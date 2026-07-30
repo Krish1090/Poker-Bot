@@ -1,0 +1,12 @@
+# Screen capture
+mss==9.0.1
+# Image handling / computer vision
+opencv-python==4.10.0.84
+numpy==2.1.3
+Pillow==11.0.0
+# OCR for reading pot/stack/bet numbers (also needs the Tesseract binary installed)
+pytesseract==0.3.13
+# Mouse/keyboard automation (pyautogui fallback for clicks if ADB is off)
+pyautogui==0.9.54
+# Win32 API: locate the BlueStacks window + manage z-order for clean grabs
+pywin32==308
